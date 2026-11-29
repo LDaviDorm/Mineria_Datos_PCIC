@@ -1,0 +1,11 @@
+# Dependencias del proyecto de mineria de datos PCIC.
+# Python 3.11. Versiones minimas iniciales; se fijaran al finalizar las pruebas.
+pandas>=2.2,<3.0
+numpy>=1.26,<3.0
+scipy>=1.12,<2.0
+scikit-learn>=1.5,<2.0
+matplotlib>=3.8,<4.0
+seaborn>=0.13,<1.0
+requests>=2.31,<3.0
+ipykernel>=6.29,<8.0
+jupyterlab>=4.2,<5.0
