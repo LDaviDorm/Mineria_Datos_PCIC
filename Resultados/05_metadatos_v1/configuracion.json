@@ -1,0 +1,41 @@
+{
+  "nombre_ejecucion": "05_metadatos_v1",
+  "experimento_04": "04_texto_v1",
+  "areas": [
+    "CC",
+    "IA",
+    "ISBD",
+    "RS",
+    "SIAV",
+    "TC"
+  ],
+  "variantes": {
+    "Base": null,
+    "Autores": "autores",
+    "Año": "anio",
+    "Afiliación 1": "afiliacion1",
+    "Afiliación 2": "afiliacion2",
+    "ISSN": "issn"
+  },
+  "peso_metadato": 1.0,
+  "tfidf": {
+    "lowercase": true,
+    "strip_accents": null,
+    "stop_words": null,
+    "token_pattern": "(?u)\\b\\w+(?:[+#]+)?",
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 2,
+    "max_features": 20000,
+    "sublinear_tf": true,
+    "norm": "l2"
+  },
+  "svm": {
+    "C": 1.0,
+    "dual": "auto",
+    "max_iter": 10000,
+    "random_state": 42
+  }
+}
