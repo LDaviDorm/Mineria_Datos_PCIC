@@ -1,0 +1,76 @@
+{
+  "nombre_ejecucion": "04_texto_v1",
+  "semilla": 42,
+  "areas": [
+    "CC",
+    "IA",
+    "ISBD",
+    "RS",
+    "SIAV",
+    "TC"
+  ],
+  "configuraciones": {
+    "T": [
+      "titulo"
+    ],
+    "TK": [
+      "titulo",
+      "keywords"
+    ],
+    "TA": [
+      "titulo",
+      "abstract"
+    ],
+    "TKA": [
+      "titulo",
+      "keywords",
+      "abstract"
+    ]
+  },
+  "tfidf": {
+    "lowercase": true,
+    "strip_accents": null,
+    "stop_words": null,
+    "token_pattern": "(?u)\\b\\w+(?:[+#]+)?",
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 2,
+    "max_features": 20000,
+    "sublinear_tf": true,
+    "norm": "l2"
+  },
+  "modelos": {
+    "Regresion_logistica": {
+      "C": 1.0,
+      "solver": "lbfgs",
+      "max_iter": 3000
+    },
+    "MultinomialNB": {
+      "alpha": 1.0
+    },
+    "GaussianNB": {
+      "var_smoothing": 1e-09
+    },
+    "KNN": {
+      "n_neighbors": 5,
+      "weights": "distance",
+      "metric": "cosine",
+      "algorithm": "brute"
+    },
+    "Arbol": {
+      "max_depth": 20,
+      "min_samples_leaf": 2,
+      "random_state": 42
+    },
+    "SVM_lineal": {
+      "C": 1.0,
+      "dual": "auto",
+      "max_iter": 10000,
+      "random_state": 42
+    }
+  },
+  "modelo_qwen": "qwen3-embedding:4b",
+  "contexto_qwen": 8192
+}

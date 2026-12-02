@@ -1,0 +1,51 @@
+﻿representacion,modelo,comparacion,ampliada,referencia,delta_f1_media,delta_f1_desv,folds_con_mejora,folds
+TF-IDF,Regresion_logistica,keywords sobre titulo,TK,T,0.09475804137263849,0.018341233830488125,5,5
+TF-IDF,Regresion_logistica,abstract sobre titulo,TA,T,0.10627654091871705,0.017640295148399827,5,5
+TF-IDF,Regresion_logistica,keywords y abstract sobre titulo,TKA,T,0.12726431298728008,0.02347435503204243,5,5
+TF-IDF,Regresion_logistica,abstract sobre titulo y keywords,TKA,TK,0.03250627161464161,0.03397104539522962,4,5
+TF-IDF,Regresion_logistica,keywords sobre titulo y abstract,TKA,TA,0.02098777206856304,0.009962798259004929,5,5
+TF-IDF,Naive_Bayes,keywords sobre titulo,TK,T,0.06627480272714904,0.017494517266961572,5,5
+TF-IDF,Naive_Bayes,abstract sobre titulo,TA,T,-0.04426354508370085,0.028681735335767386,0,5
+TF-IDF,Naive_Bayes,keywords y abstract sobre titulo,TKA,T,-0.01965219794740334,0.024063646323886127,2,5
+TF-IDF,Naive_Bayes,abstract sobre titulo y keywords,TKA,TK,-0.08592700067455238,0.0285221291501134,0,5
+TF-IDF,Naive_Bayes,keywords sobre titulo y abstract,TKA,TA,0.024611347136297514,0.01010740047290981,5,5
+TF-IDF,KNN,keywords sobre titulo,TK,T,0.07912344996856674,0.007110535100971714,5,5
+TF-IDF,KNN,abstract sobre titulo,TA,T,0.10808053778458367,0.014432418290159309,5,5
+TF-IDF,KNN,keywords y abstract sobre titulo,TKA,T,0.11960734792237973,0.009995572084159613,5,5
+TF-IDF,KNN,abstract sobre titulo y keywords,TKA,TK,0.04048389795381298,0.014887367184363544,5,5
+TF-IDF,KNN,keywords sobre titulo y abstract,TKA,TA,0.01152681013779604,0.008538812075889399,5,5
+TF-IDF,Arbol,keywords sobre titulo,TK,T,0.10536575786765975,0.012973373073589175,5,5
+TF-IDF,Arbol,abstract sobre titulo,TA,T,0.17020850369678947,0.03206244864954227,5,5
+TF-IDF,Arbol,keywords y abstract sobre titulo,TKA,T,0.18713166651017868,0.024548771434106005,5,5
+TF-IDF,Arbol,abstract sobre titulo y keywords,TKA,TK,0.08176590864251894,0.024095848650031806,5,5
+TF-IDF,Arbol,keywords sobre titulo y abstract,TKA,TA,0.016923162813389226,0.02345163137248551,3,5
+TF-IDF,SVM_lineal,keywords sobre titulo,TK,T,0.09543788289258862,0.01647632674071047,5,5
+TF-IDF,SVM_lineal,abstract sobre titulo,TA,T,0.13468124816952892,0.02130476087227423,5,5
+TF-IDF,SVM_lineal,keywords y abstract sobre titulo,TKA,T,0.15465915778334,0.02568786801860627,5,5
+TF-IDF,SVM_lineal,abstract sobre titulo y keywords,TKA,TK,0.059221274890751394,0.03467789290666564,5,5
+TF-IDF,SVM_lineal,keywords sobre titulo y abstract,TKA,TA,0.019977909613811094,0.014776134506946623,5,5
+Qwen,Regresion_logistica,keywords sobre titulo,TK,T,0.055266824590451104,0.019974688147395447,5,5
+Qwen,Regresion_logistica,abstract sobre titulo,TA,T,0.07275896518263927,0.019571987499438948,5,5
+Qwen,Regresion_logistica,keywords y abstract sobre titulo,TKA,T,0.07586302401161935,0.010118253862858518,5,5
+Qwen,Regresion_logistica,abstract sobre titulo y keywords,TKA,TK,0.020596199421168238,0.015929504888452118,4,5
+Qwen,Regresion_logistica,keywords sobre titulo y abstract,TKA,TA,0.0031040588289800606,0.0151619657061415,3,5
+Qwen,Naive_Bayes,keywords sobre titulo,TK,T,0.03371163523413008,0.0024201640310800125,5,5
+Qwen,Naive_Bayes,abstract sobre titulo,TA,T,0.06290636679891837,0.014339750315978606,5,5
+Qwen,Naive_Bayes,keywords y abstract sobre titulo,TKA,T,0.057145937298799535,0.008321873559102614,5,5
+Qwen,Naive_Bayes,abstract sobre titulo y keywords,TKA,TK,0.023434302064669454,0.008855685871585644,5,5
+Qwen,Naive_Bayes,keywords sobre titulo y abstract,TKA,TA,-0.005760429500118835,0.018623679138347633,3,5
+Qwen,KNN,keywords sobre titulo,TK,T,0.0005381837503663833,0.015422727846333658,2,5
+Qwen,KNN,abstract sobre titulo,TA,T,0.01685190025717511,0.010125834307955165,5,5
+Qwen,KNN,keywords y abstract sobre titulo,TKA,T,0.037876599829234706,0.01570068730163906,5,5
+Qwen,KNN,abstract sobre titulo y keywords,TKA,TK,0.03733841607886832,0.020373054794113547,5,5
+Qwen,KNN,keywords sobre titulo y abstract,TKA,TA,0.02102469957205959,0.010366615509744357,5,5
+Qwen,Arbol,keywords sobre titulo,TK,T,0.017732962971316713,0.024644362963070484,4,5
+Qwen,Arbol,abstract sobre titulo,TA,T,0.0008249273297841087,0.041647925185119936,3,5
+Qwen,Arbol,keywords y abstract sobre titulo,TKA,T,0.004446430149107949,0.01179370271743022,4,5
+Qwen,Arbol,abstract sobre titulo y keywords,TKA,TK,-0.013286532822208763,0.03533359215978026,2,5
+Qwen,Arbol,keywords sobre titulo y abstract,TKA,TA,0.003621502819323841,0.04841592438866526,3,5
+Qwen,SVM_lineal,keywords sobre titulo,TK,T,0.07725890715451635,0.017786361587228263,5,5
+Qwen,SVM_lineal,abstract sobre titulo,TA,T,0.07433952548882033,0.03410264028962785,5,5
+Qwen,SVM_lineal,keywords y abstract sobre titulo,TKA,T,0.08417115479829708,0.02461067023523421,5,5
+Qwen,SVM_lineal,abstract sobre titulo y keywords,TKA,TK,0.006912247643780733,0.012627716049558039,4,5
+Qwen,SVM_lineal,keywords sobre titulo y abstract,TKA,TA,0.00983162930947674,0.01587012756641636,3,5
