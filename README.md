@@ -8,10 +8,6 @@ Proyecto final de la asignatura **Minería de Datos y sus Aplicaciones**, desarr
 
 Se compararon **TF-IDF** y **Qwen3-Embedding-4B**, ejecutado localmente con Ollama, como representaciones del texto. Los modelos predicen una de seis etiquetas: **CC, IA, ISBD, RS, SIAV y TC**.
 
-**Estado:** experimentación concluida. El mejor F1 macro observado en la comparación exploratoria de cierre fue **0.4503**, con **Qwen + título, palabras clave y resumen + regresión logística**. Este resultado debe interpretarse junto con las limitaciones descritas más adelante.
-
-El repositorio es **privado** y conserva los datos bibliográficos y los resultados necesarios para la revisión académica. Los embeddings y los modelos serializados se mantienen fuera del seguimiento de Git y se generan mediante las libretas.
-
 ## 1. Revisión rápida
 
 Para revisar el trabajo no es necesario volver a entrenar los modelos ni instalar Ollama. Se pueden consultar las libretas con sus salidas guardadas y los archivos de resultados:
