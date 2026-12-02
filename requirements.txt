@@ -1,11 +1,17 @@
-# Dependencias del proyecto de mineria de datos PCIC.
-# Python 3.11. Versiones minimas iniciales; se fijaran al finalizar las pruebas.
-pandas>=2.2,<3.0
+# Proyecto de mineria de datos PCIC.
+
+# Datos, representaciones y modelos
 numpy>=1.26,<3.0
+pandas>=2.2,<3.0
 scipy>=1.12,<2.0
-scikit-learn>=1.5,<2.0
+scikit-learn==1.9.1
 matplotlib>=3.8,<4.0
-seaborn>=0.13,<1.0
-requests>=2.31,<3.0
+joblib>=1.4,<2.0
+
+# Ejecución y visualización de las libretas
+ipython>=8.18,<10.0
 ipykernel>=6.29,<8.0
 jupyterlab>=4.2,<5.0
+
+# Ollama es una aplicacion externa. Instalarla por separado.
+# Modelo usado: ollama pull qwen3-embedding:4b

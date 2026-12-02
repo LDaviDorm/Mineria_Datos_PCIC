@@ -1,11 +1,3 @@
-# Python
-__pycache__/
-*.py[cod]
-.pytest_cache/
-
-# Jupyter
-.ipynb_checkpoints/
-
 # Entornos virtuales y configuracion local
 .venv/
 venv/
@@ -17,30 +9,39 @@ env/
 .vscode/
 .idea/
 
-# Archivos temporales del sistema
-.DS_Store
-Thumbs.db
-Desktop.ini
-*.tmp
-*.log
+# Python y Jupyter
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
 
-# Modelos locales y archivos de gran tamano
+# Embeddings, arreglos y modelos generados: se conservan localmente
+*.npz
+*.npy
+*.joblib
+*.pkl
+*.pickle
+
+# Pesos de modelos locales
+.ollama/
 *.gguf
 *.safetensors
 *.pt
 *.pth
-*.pkl
-*.joblib
-*.npy
-*.npz
-*.parquet
 
-# Los CSV de Datos/ y Datos_procesados/ se permiten en el
-# repositorio privado UNICAMENTE si se cuenta con autorizacion.
-# Descomentar estas reglas si no se permite subir los datos:
-# /Datos/
-# /Datos_procesados/
-# /Representaciones/
-# /Resultados/
-# /Figuras/
-# Revisar tambien las salidas de las libretas antes de publicarlas.
+# Archivos temporales del sistema
+.DS_Store
+Thumbs.db
+Desktop.ini
+desktop.ini
+*.tmp
+*.log
+
+# Temporales de LaTeX; se conservan .tex, .bib, .bbl y .pdf
+*.aux
+*.blg
+*.fdb_latexmk
+*.fls
+*.synctex.gz
+*.toc
+*.out

@@ -1,2 +1,15 @@
-# Auto detect text files and perform LF normalization
+# Texto del codigo y la documentacion
 * text=auto
+*.md text eol=lf
+*.py text eol=lf
+*.ipynb text eol=lf
+*.json text eol=lf
+*.txt text eol=lf
+*.tex text eol=lf
+*.bib text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf
+
+# -text evita conversiones de saltos de linea; no elimina el archivo de Git.
+*.csv -text
+*.tsv -text
